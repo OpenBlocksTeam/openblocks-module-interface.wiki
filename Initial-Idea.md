@@ -10,9 +10,10 @@ public class IyxanProjectManager implements OpenBlocksModule {
         *
         * Initial ideas for types would be: 
         * PROJECT_MANAGER: For exporting, saving, restoring, opening projects. Basically on how the projects are stored.
-        * PROJECT_PARSER: For parsing projects, this can be used to parse custom formats. This module must have a way to parse LOGIC, and LAYOUT
-        * PROJECT_LAYOUT_VIEW: For rendering the project's Layout, you can get the layout from using the LAYOUT_PARSER module (we use sketchware-blocks-view for this)
-        * PROJECT_LOGIC_VIEW: For displaying, and editing the project's logic
+        * PROJECT_PARSER: To parse project files, this can be used to parse custom formats. This module must have a way to parse LOGIC, and LAYOUT
+        * PROJECT_LAYOUT_VIEW: To render the project's Layout, you can get the layout from using the LAYOUT_PARSER module (we use sketchware-blocks-view for this)
+        * PROJECT_LOGIC_VIEW: To display and edit the project's logic
+        * PROJECT_COMPILER: To compile the LAYOUT and LOGIC into a ready-to-install APK file
         *
         * That's currently it, This might expand in the future.
         * 
