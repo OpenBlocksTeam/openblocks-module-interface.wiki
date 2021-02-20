@@ -2,7 +2,7 @@ So this library is basically a standard to communicate between an openblocks mod
 
 Example Code:
 ```java
-public class IyxanProjectManager implements OpenBlocksModule {
+public class IyxanProjectManager implements OpenBlocksModule.ProjectManager {
     @Override
     public int getType() {
        /* This function is used to indicate what type of module is this?
@@ -38,8 +38,8 @@ public class IyxanProjectManager implements OpenBlocksModule {
     }
     
     @Override
-    public OpenBlocksProject readProject(String project_id) {
-        // Here, we're going to read the project
+    public OpenBlocksProject getProject(String project_id) {
+        // Here, we're going to get the project
         OpenBlocksProject output = new OpenBlocksProject(); // Initialize an empty project
         ArrayList<OpenBlocksFile> files = new ArrayList<>(); // Initialize an empty files
 
@@ -53,9 +53,12 @@ public class IyxanProjectManager implements OpenBlocksModule {
         
         // Finally, save it to the output
         output.files = files;
+
+        // Don't forgot to set the id!
+        output.ID = project_id;
         
-       // Aand return it
-       return output;
+        // Aand return it
+        return output;
     }
 
     @Override
