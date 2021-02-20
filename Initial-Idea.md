@@ -2,7 +2,7 @@ So this library is basically a standard to communicate between an openblocks mod
 
 Example Code:
 ```java
-public class IyxanProjectManager extends OpenBlocksModule {
+public class IyxanProjectManager implements OpenBlocksModule {
     @Override
     public int getType() {
        /* This function is used to indicate what type of module is this?
