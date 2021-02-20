@@ -80,9 +80,9 @@ So, If you want to deploy this code, you can do this:
  - Rename the APK extension to be a JAR file
  - Create a file named `openblocks-module-manifest.json`, edit and put this code:
    ```json
-   {"name": "IyxanProjectManager", "classname": "com.iyxan23.project.manager", "version": 1, "lib_version": 1}
+   {"name": "IyxanProjectManager", "classpath": "com.iyxan23.project.manager.IyxanProjectManager", "version": 1, "lib_version": 1}
    ```
- - Zip all of those files (JAR, and the `openblocks-module-manifest.json`) into a zip file
+ - Zip all of those files (JAR, and the `openblocks-module-manifest.json`) into 1 zip file
  - Then load it on the OpenBlocks App
 
-More information: https://stackoverflow.com/a/25748704/9613353
+More information: https://stackoverflow.com/a/25748704/9613353, https://stackoverflow.com/a/6860579/9613353
