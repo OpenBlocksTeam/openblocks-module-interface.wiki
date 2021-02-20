@@ -70,3 +70,15 @@ public class IyxanProjectManager implements OpenBlocksModule {
     }
 }
 ```
+
+So, If you want to deploy this code, you can do this:
+ - Compile it as an APK
+ - Rename the APK extension to be a JAR file
+ - Create a file named `openblocks-module-manifest.json`, edit and put this code:
+   ```json
+   {"name": "IyxanProjectManager", "classname": "com.iyxan23.project.manager", "version": 1, "lib_version": 1}
+   ```
+ - Zip all of those files (JAR, and the `openblocks-module-manifest.json`) into a zip file
+ - Then load it on the OpenBlocks App
+
+More information: https://stackoverflow.com/a/25748704/9613353
