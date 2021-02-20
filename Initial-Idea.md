@@ -6,7 +6,7 @@ public class IyxanProjectManager extends OpenBlocksModule {
     @Override
     public int getType() {
        /* This function is used to indicate what type of module is this?
-        * OpenBlocks need atleast 1 module for each tipe for it to work
+        * OpenBlocks need at least 1 module for each type for it to work
         *
         * Initial ideas for types would be: 
         * PROJECT_MANAGER: For exporting, saving, restoring, opening projects. Basically on how the projects are stored.
@@ -29,6 +29,7 @@ public class IyxanProjectManager extends OpenBlocksModule {
         // In this example project manager, we're just going to save the stuff to the /.openblocks/projects/{ID}/ directory
         String external_dir = Environment.getExternalStorageDirectory();
         String project_dir = external_dir + "/.openblocks/projects/" + project.getID() + "/";
+
         for (OpenBlocksFile data: project.files) {  // project.files is an Array List of OpenBlocksFile
             Util.writeFile(project_dir data.getName(), data.getData());
         }
@@ -44,6 +45,7 @@ public class IyxanProjectManager extends OpenBlocksModule {
         // Because we write our files on /.openblocks/projects/{ID}/ directory, we're gonna read from that too.
         String external_dir = Environment.getExternalStorageDirectory();
         String project_dir = external_dir + "/.openblocks/projects/" + project_id + "/";
+
         for (File file: new File().listDir()) {
             files.add(new OpenBlocksFile(Util.readFile(file), file.getName())); // Note: Imaginary function Util.readFile returns byte[]
         }
@@ -57,13 +59,13 @@ public class IyxanProjectManager extends OpenBlocksModule {
 
     @Override
     public void exportProject(OpenBlocksProject project) throws NotSupportedException {
-        // uhhh, let's pretend we don't have plan on making export project, so, well, let's just throw that we doesn't support exporting projects
+        // uhhh, let's pretend we don't have plan on making export project, so, well, let's just throw a NotSupportedException, indicating that we don't support exporting projects
         throw new NotSupportedException("Exporting project in IyxanProjectManager is not supported, please wait for future update");
     }
 
     @Override
     public OpenBlocksProject importProject() throws NotSupportedException {
-        // uhhh, it's the same for import project
+        // uhh, it's the same for import project
         throw new NotSupportedException("Importing project in IyxanProjectManager is not supported, please wait for future update");
     }
 }
