@@ -1,1 +1,1 @@
-Welcome to the OpenBlocks Module Communicator wiki! Make yourself comfortable, get a cup of coffee, and start reading.
+Welcome to the OpenBlocks Module Interface wiki! Make yourself comfortable, get a cup of coffee, and start reading.
