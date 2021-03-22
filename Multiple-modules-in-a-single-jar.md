@@ -2,7 +2,7 @@ An idea of having multiple modules in just a single jar
 
 ```json
 {
-  "jar_name": "MyModule.jar",
+  "jar": "MyModule.jar",
   "modules": [
     {
       "name": "IyxanProjectManager",
